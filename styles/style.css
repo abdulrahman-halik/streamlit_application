@@ -1,0 +1,89 @@
+:root {
+  /* Standard "Corporate" Palette */
+  --bg: #f8f9fa;       /* Very light gray background */
+  --card: #ffffff;     /* Pure white cards */
+  --accent: #007bff;   /* Standard Bootstrap Blue */
+  --muted: #6c757d;    /* Muted gray text */
+  --text: #212529;     /* Dark gray/Black text for high contrast */
+  --border: #dee2e6;   /* Standard border color */
+}
+
+/* Page Background */
+.stApp, body {
+  background-color: var(--bg);
+  /* Removed complex gradients for a cleaner look */
+  background-image: none;
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* Main card / Blocks */
+.app-main-card, .css-1d391kg, .stBlock {
+  background-color: var(--card);
+  border-radius: 8px; /* Slightly sharper corners are more standard */
+  padding: 20px;
+  /* Soft, subtle shadow instead of a glow */
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05); 
+  border: 1px solid var(--border);
+}
+
+/* Title and Headings */
+h1, .stMarkdown h1, h2, h3 {
+  color: #1a1a1a;
+  font-weight: 600;
+  letter-spacing: normal;
+}
+
+/* Buttons */
+button[kind="primary"], .stButton>button, .stDownloadButton>button {
+  background: var(--accent); /* Solid blue */
+  color: #fff !important;
+  border: 1px solid var(--accent);
+  padding: 8px 16px;
+  border-radius: 6px; /* Standard button radius */
+  box-shadow: none;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+button[kind="primary"]:hover, .stButton>button:hover {
+  background-color: #0056b3; /* Darker blue on hover */
+  transform: none; /* Removed the "jump" effect */
+}
+
+/* Inputs (Text, Number, Select) */
+input, textarea, .stTextInput>div>div>input, .stNumberInput>div>div>input {
+  background-color: #ffffff;
+  color: var(--text);
+  border-radius: 4px;
+  /* Clearly defined border */
+  border: 1px solid #ced4da; 
+  padding: 8px 12px;
+}
+
+/* Focus state for inputs - crucial for usability */
+input:focus, .stTextInput>div>div>input:focus {
+  border-color: var(--accent);
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(0,123,255,0.25);
+}
+
+/* Labels */
+label, .stMarkdown p {
+  color: var(--text);
+}
+
+/* Tables */
+.stDataFrame table {
+  border: 1px solid var(--border);
+}
+.stDataFrame th {
+  background-color: #f1f3f5;
+  color: #495057;
+  font-weight: 600;
+  border-bottom: 2px solid var(--border);
+}
+.stDataFrame td {
+  border-bottom: 1px solid var(--border);
+  color: var(--text);
+}
